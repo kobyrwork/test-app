@@ -84,3 +84,4 @@ Temporary Items
 /installer/deps
 
 # End of https://www.gitignore.io/api/linux,macos,elixir,phoenix
+config.bat
